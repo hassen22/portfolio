@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { sectionContainer } from "./AppSectionAnimations";
-import { MapPin, Mail, Linkedin, FileText } from "lucide-react";
+import { Mail, Linkedin, FileText } from "lucide-react";
 export function AboutSection() {
   return (
     <section id="about" className="py-20 bg-secondary/30">
@@ -35,11 +35,11 @@ export function AboutSection() {
             }}
           >
             <div className="relative w-64 h-64 rounded-full overflow-hidden border-4 border-blue-500/30">
-              <div className="w-full h-full bg-gradient-to-br from-blue-500 to-purple-600 opacity-70"></div>
-              {/* Placeholder for profile image */}
-              <div className="absolute inset-0 flex items-center justify-center text-white text-6xl font-bold">
-                HM
-              </div>
+              <img
+                src="/profile.jpeg"
+                alt="Hassen Mejri"
+                className="absolute top-0 left-0 w-full h-full object-cover"
+              />
             </div>
           </motion.div>
           {/* Bio */}
@@ -67,10 +67,6 @@ export function AboutSection() {
               performance, quality, and clean UX.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {/* <div className="flex items-center">
-                <MapPin className="h-5 w-5 text-blue-500 mr-2" />
-                <span>Berlin, Germany</span>
-              </div> */}
               <div className="flex items-center">
                 <Mail className="h-5 w-5 text-blue-500 mr-2" />
                 <a
