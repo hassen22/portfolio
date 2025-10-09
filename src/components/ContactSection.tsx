@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { sectionContainer } from "./AppSectionAnimations";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, Send } from "lucide-react";
 export function ContactSection() {
   const [formData, setFormData] = useState({
     name: "",
@@ -23,7 +23,7 @@ export function ContactSection() {
     // Form submission logic would go here
     console.log("Form submitted:", formData);
     alert(
-      "Thanks for your message! This is a demo form, so no message was actually sent."
+      "Thanks for your message! I'll get back to you as soon as possible."
     );
     setFormData({
       name: "",
@@ -156,7 +156,7 @@ export function ContactSection() {
             </div>
           </motion.div>
           {/* Contact Form */}
-          <motion.div
+          {/* <motion.div
             initial={{
               opacity: 0,
               x: 50,
@@ -256,7 +256,7 @@ export function ContactSection() {
                 </button>
               </div>
             </form>
-          </motion.div>
+          </motion.div> */}
         </div>
       </div>
     </section>

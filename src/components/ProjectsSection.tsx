@@ -32,7 +32,8 @@ export function ProjectsSection() {
         "Prisma",
         "PostgreSQL",
       ],
-      imageUrl: "/devix.png",
+      imageUrl:
+        "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=2670&auto=format&fit=crop",
       liveUrl: "https://devix-tau.vercel.app/en",
       githubUrl: "https://gitlab.com/hassen_mejri/devix",
     },
