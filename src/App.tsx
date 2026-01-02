@@ -6,11 +6,11 @@ import { EducationSection } from './components/EducationSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
-import { Analytics } from "@vercel/analytics/next"
+import { inject } from '@vercel/analytics';
 import { Starfield } from './components/Starfield';
 export function App() {
+  inject();
   return <div className="bg-background text-foreground min-h-screen w-full relative">
-    <Analytics />
     <Starfield />
     <Header />
     <main>
