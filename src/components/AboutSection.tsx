@@ -61,7 +61,7 @@ export function AboutSection() {
               delay: 0.2,
             }}
           >
-            <h3 className="text-2xl font-bold mb-4">Software Engineer</h3>
+            <h3 className="text-2xl font-bold mb-4">Senior Software Engineer</h3>
             <p className="text-muted-foreground mb-6">
               I build scalable products with React and TypeScript. Focused on
               performance, quality, and clean UX.

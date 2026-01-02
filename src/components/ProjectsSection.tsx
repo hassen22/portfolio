@@ -6,6 +6,21 @@ export function ProjectsSection() {
   const [hoveredProject, setHoveredProject] = useState<number | null>(null);
   const projects = [
     {
+      title: "BunnyLync",
+      description: "Link-in-bio and digital storefront platform enabling businesses to showcase products and services.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Shadcn/ui",
+        "Prisma",
+        "PostgreSQL",
+      ],
+      imageUrl: "/bunnylync.png",
+      liveUrl: "https://bunnylync.com",
+    },
+    {
       title: "fantasytpl",
       description: "Fantasy football app for Tunisian league",
       technologies: [

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Mail } from "lucide-react";
 import { SkillsSection } from "@/components/SkillsSection";
 
 export function HeroSection() {
@@ -29,8 +29,17 @@ export function HeroSection() {
               Hassen Mejri
             </h1>
             <h2 className="text-xl md:text-3xl font-medium text-blue-500 mb-8">
-              Software Engineer
+              Senior Software Engineer
             </h2>
+            <div className="flex items-center justify-center gap-2 mb-8">
+              <a
+                href="mailto:hassen.mejri7@outlook.com"
+                className="hover:text-blue-500 transition-colors flex items-center gap-2"
+              >
+                <Mail className="h-5 w-5 text-blue-500" />
+                hassen.mejri7@outlook.com
+              </a>
+            </div>
             <div className="mb-8">
               <SkillsSection />
             </div>
@@ -47,7 +56,6 @@ export function HeroSection() {
                 duration: 0.6,
               }}
             >
-              I build fast, resilient web apps.
             </motion.p>
             <motion.div
               initial={{

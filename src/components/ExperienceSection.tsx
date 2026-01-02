@@ -1,13 +1,22 @@
 import { motion } from "framer-motion";
 import { sectionContainer } from "./AppSectionAnimations";
-import { Briefcase, Calendar } from "lucide-react";
+import { Briefcase } from "lucide-react";
 export function ExperienceSection() {
   const experiences = [
+    {
+      title: "Senior Software Engineer",
+      company: "Medius",
+      responsibilities: [
+        "Contributing to Medius' large-scale financial SaaS products used by enterprise customers.",
+        "Designing and implementing complex frontend features with a strong focus on performance.",
+        "Collaborating closely with backend engineers, product managers, and designers to deliver high-quality releases.",
+        "Driving technical discussions, reviewing code, and promoting best practices across the frontend codebase.",
+      ],
+    },
     {
       title: "Software Engineer",
       company: "Cognira",
       location: "Tunis, Tunisia",
-      period: "Oct 2021 – present",
       responsibilities: [
         "Led wholesale sales platform development.",
         "Owned React + TS architecture and shipped reusable components.",
@@ -20,7 +29,6 @@ export function ExperienceSection() {
       title: "Software Engineer Intern",
       company: "Linedata",
       location: "Tunis, Tunisia",
-      period: "Feb 2021 – Aug 2021",
       responsibilities: [
         "Built CI platform (MERN + Jenkins) and cut QA setup time by 50%.",
       ],
@@ -29,7 +37,6 @@ export function ExperienceSection() {
       title: "Software Engineer Intern",
       company: "Confledis",
       location: "Remote (Paris, France)",
-      period: "Aug 2020 – Sep 2020",
       responsibilities: [
         "Migrated React app to TypeScript and improved type safety.",
       ],
@@ -70,15 +77,13 @@ export function ExperienceSection() {
                 duration: 0.6,
                 delay: index * 0.2,
               }}
-              className={`relative mb-12 md:w-1/2 ${
-                index % 2 === 0 ? "md:pr-12 md:ml-auto" : "md:pl-12"
-              }`}
+              className={`relative mb-12 md:w-1/2 ${index % 2 === 0 ? "md:pr-12 md:ml-auto" : "md:pl-12"
+                }`}
             >
               {/* Timeline dot */}
               <div
-                className={`absolute top-0 ${
-                  index % 2 === 0 ? "md:-left-4 left-4" : "md:-right-4 left-4"
-                } w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center z-10`}
+                className={`absolute top-0 ${index % 2 === 0 ? "md:-left-4 left-4" : "md:-right-4 left-4"
+                  } w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center z-10`}
               >
                 <Briefcase className="h-4 w-4 text-white" />
               </div>
@@ -88,10 +93,6 @@ export function ExperienceSection() {
                 <h4 className="text-lg font-medium mb-2">{exp.company}</h4>
                 <div className="flex items-center mb-4 text-sm text-muted-foreground">
                   <span className="mr-4">{exp.location}</span>
-                  <span className="flex items-center">
-                    <Calendar className="h-4 w-4 mr-1" />
-                    {exp.period}
-                  </span>
                 </div>
                 {/*  Responsibilities */}
                 <h5 className="font-semibold mb-2">Key Responsibilities:</h5>
