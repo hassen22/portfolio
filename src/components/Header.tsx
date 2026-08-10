@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { Link } from "react-router-dom";
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -39,6 +40,11 @@ export function Header() {
       name: "Contact",
       href: "#contact",
     },
+    {
+      name: "Blog",
+      href: "/blog",
+      isRoute: true,
+    },
   ];
   return (
     <header
@@ -71,12 +77,21 @@ export function Header() {
           <ul className="flex space-x-8">
             {navLinks.map((link) => (
               <li key={link.name}>
-                <a
-                  href={link.href}
-                  className="text-sm font-medium hover:text-blue-500 transition-colors"
-                >
-                  {link.name}
-                </a>
+                {(link as any).isRoute ? (
+                  <Link
+                    to={link.href}
+                    className="text-sm font-medium hover:text-blue-500 transition-colors"
+                  >
+                    {link.name}
+                  </Link>
+                ) : (
+                  <a
+                    href={link.href}
+                    className="text-sm font-medium hover:text-blue-500 transition-colors"
+                  >
+                    {link.name}
+                  </a>
+                )}
               </li>
             ))}
           </ul>
@@ -96,13 +111,23 @@ export function Header() {
           <ul className="flex flex-col items-center py-4">
             {navLinks.map((link) => (
               <li key={link.name} className="w-full">
-                <a
-                  href={link.href}
-                  className="block py-2 text-center text-sm font-medium hover:text-blue-500 transition-colors"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {link.name}
-                </a>
+                {(link as any).isRoute ? (
+                  <Link
+                    to={link.href}
+                    className="block py-2 text-center text-sm font-medium hover:text-blue-500 transition-colors"
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    {link.name}
+                  </Link>
+                ) : (
+                  <a
+                    href={link.href}
+                    className="block py-2 text-center text-sm font-medium hover:text-blue-500 transition-colors"
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    {link.name}
+                  </a>
+                )}
               </li>
             ))}
           </ul>
