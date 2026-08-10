@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="kbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kbBg)" />
+  <!-- Column 1: TODO -->
+  <rect x="40" y="50" width="220" height="400" rx="10" fill="#1e293b" stroke="#334155" />
+  <rect x="55" y="70" width="100" height="24" rx="12" fill="#3b82f6" fill-opacity="0.2" />
+  <text x="105" y="87" text-anchor="middle" fill="#60a5fa" font-family="sans-serif" font-size="13" font-weight="bold">TODO (3)</text>
+  <rect x="55" y="110" width="190" height="80" rx="8" fill="#0f172a" stroke="#475569" />
+  <text x="70" y="140" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="600">Design System Spec</text>
+  <rect x="70" y="155" width="50" height="18" rx="4" fill="#ef4444" fill-opacity="0.3" />
+  <text x="95" y="168" text-anchor="middle" fill="#fca5a5" font-family="sans-serif" font-size="11">HIGH</text>
+
+  <!-- Column 2: IN PROGRESS -->
+  <rect x="290" y="50" width="220" height="400" rx="10" fill="#1e293b" stroke="#334155" />
+  <rect x="305" y="70" width="130" height="24" rx="12" fill="#eab308" fill-opacity="0.2" />
+  <text x="370" y="87" text-anchor="middle" fill="#fde047" font-family="sans-serif" font-size="13" font-weight="bold">IN PROGRESS (2)</text>
+  <rect x="305" y="110" width="190" height="90" rx="8" fill="#0f172a" stroke="#eab308" stroke-width="1.5" />
+  <text x="320" y="140" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="600">Dnd Drag &amp; Drop</text>
+  <text x="320" y="160" fill="#94a3b8" font-family="sans-serif" font-size="12">Implement dnd-kit hooks</text>
+  <rect x="320" y="172" width="60" height="18" rx="4" fill="#eab308" fill-opacity="0.3" />
+  <text x="350" y="185" text-anchor="middle" fill="#fde047" font-family="sans-serif" font-size="11">MEDIUM</text>
+
+  <!-- Column 3: DONE -->
+  <rect x="540" y="50" width="220" height="400" rx="10" fill="#1e293b" stroke="#334155" />
+  <rect x="555" y="70" width="100" height="24" rx="12" fill="#22c55e" fill-opacity="0.2" />
+  <text x="605" y="87" text-anchor="middle" fill="#4ade80" font-family="sans-serif" font-size="13" font-weight="bold">DONE (5)</text>
+  <rect x="555" y="110" width="190" height="80" rx="8" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.4" />
+  <text x="570" y="140" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="600">Zustand Persistence</text>
+  <rect x="570" y="155" width="45" height="18" rx="4" fill="#22c55e" fill-opacity="0.3" />
+  <text x="592" y="168" text-anchor="middle" fill="#86efac" font-family="sans-serif" font-size="11">LOW</text>
+</svg>

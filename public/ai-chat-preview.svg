@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgGrad)" />
+  <!-- Terminal Window Header -->
+  <rect x="50" y="40" width="700" height="420" rx="16" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.4" />
+  <rect x="50" y="40" width="700" height="40" rx="16" fill="#0f172a" />
+  <circle cx="80" cy="60" r="6" fill="#ef4444" />
+  <circle cx="100" cy="60" r="6" fill="#f59e0b" />
+  <circle cx="120" cy="60" r="6" fill="#10b981" />
+  <text x="400" y="65" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="14" font-weight="600">TypeScript AI Assistant (Llama 3.1 Streaming)</text>
+  
+  <!-- Chat Messages -->
+  <!-- User Message -->
+  <rect x="360" y="110" width="360" height="60" rx="12" fill="#2563eb" />
+  <text x="380" y="145" fill="#ffffff" font-family="sans-serif" font-size="15">How do I infer return types in TypeScript?</text>
+  
+  <!-- AI Message -->
+  <rect x="80" y="190" width="480" height="140" rx="12" fill="#1e293b" stroke="#334155" />
+  <text x="100" y="225" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">AI Mentor (Cloudflare Worker):</text>
+  <text x="100" y="255" fill="#e2e8f0" font-family="monospace" font-size="14">You can use the <tspan fill="#f43f5e">ReturnType&lt;T&gt;</tspan> utility type!</text>
+  <text x="100" y="285" fill="#94a3b8" font-family="monospace" font-size="13">type MyFn = () =&gt; string;</text>
+  <text x="100" y="305" fill="#94a3b8" font-family="monospace" font-size="13">type Result = ReturnType&lt;MyFn&gt;; // string</text>
+  
+  <!-- Streaming Prompt Bar -->
+  <rect x="80" y="380" width="640" height="50" rx="25" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <text x="110" y="411" fill="#64748b" font-family="sans-serif" font-size="14">Ask any TypeScript or Frontend engineering question...</text>
+  <circle cx="690" cy="405" r="15" fill="#0284c7" />
+  <polygon points="686,400 696,405 686,410" fill="#ffffff" />
+</svg>

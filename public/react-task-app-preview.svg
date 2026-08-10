@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="taskBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#27272a" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#taskBg)" />
+  <rect x="50" y="40" width="700" height="420" rx="14" fill="#09090b" stroke="#3f3f46" />
+  
+  <text x="80" y="90" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="bold">Task Management Workspace</text>
+  
+  <!-- Task List Item 1 -->
+  <rect x="80" y="120" width="640" height="60" rx="8" fill="#18181b" stroke="#3f3f46" />
+  <circle cx="110" cy="150" r="12" fill="#22c55e" />
+  <text x="110" y="155" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">✓</text>
+  <text x="140" y="155" fill="#a1a1aa" font-family="sans-serif" font-size="16" style="text-decoration: line-through;">Component Architecture Refactoring</text>
+  <rect x="610" y="137" width="90" height="26" rx="13" fill="#22c55e" fill-opacity="0.2" />
+  <text x="655" y="154" text-anchor="middle" fill="#4ade80" font-family="sans-serif" font-size="12" font-weight="bold">Completed</text>
+
+  <!-- Task List Item 2 -->
+  <rect x="80" y="200" width="640" height="60" rx="8" fill="#18181b" stroke="#3b82f6" stroke-width="1.5" />
+  <circle cx="110" cy="230" r="12" fill="none" stroke="#3b82f6" stroke-width="2" />
+  <text x="140" y="235" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="600">Implement Custom Custom Context Hooks</text>
+  <rect x="610" y="217" width="90" height="26" rx="13" fill="#3b82f6" fill-opacity="0.2" />
+  <text x="655" y="234" text-anchor="middle" fill="#60a5fa" font-family="sans-serif" font-size="12" font-weight="bold">In Progress</text>
+
+  <!-- Task List Item 3 -->
+  <rect x="80" y="280" width="640" height="60" rx="8" fill="#18181b" stroke="#3f3f46" />
+  <circle cx="110" cy="310" r="12" fill="none" stroke="#71717a" stroke-width="2" />
+  <text x="140" y="315" fill="#e4e4e7" font-family="sans-serif" font-size="16">Unit Test Suite for State Reducers</text>
+  <rect x="610" y="297" width="90" height="26" rx="13" fill="#71717a" fill-opacity="0.2" />
+  <text x="655" y="314" text-anchor="middle" fill="#a1a1aa" font-family="sans-serif" font-size="12" font-weight="bold">Pending</text>
+</svg>

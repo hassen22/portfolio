@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="btBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#btBg)" />
+  <rect x="40" y="40" width="720" height="420" rx="12" fill="#09090b" stroke="#27272a" stroke-width="2" />
+  <!-- Header -->
+  <rect x="40" y="40" width="720" height="40" rx="12" fill="#18181b" />
+  <circle cx="70" cy="60" r="6" fill="#ef4444" />
+  <circle cx="90" cy="60" r="6" fill="#eab308" />
+  <circle cx="110" cy="60" r="6" fill="#22c55e" />
+  <text x="400" y="65" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="14">BT — Browser Terminal CLI v1.0</text>
+
+  <!-- Output Lines -->
+  <text x="70" y="120" fill="#22c55e" font-family="monospace" font-size="15">$ cookie list</text>
+  <text x="70" y="150" fill="#e4e4e7" font-family="monospace" font-size="14">✓ Found 2 cookies:</text>
+  <text x="90" y="180" fill="#38bdf8" font-family="monospace" font-size="14">session_id = "sess_9921a8f"</text>
+  <text x="90" y="205" fill="#38bdf8" font-family="monospace" font-size="14">theme_preference = "dark"</text>
+
+  <text x="70" y="255" fill="#22c55e" font-family="monospace" font-size="15">$ local get user_settings</text>
+  <text x="70" y="285" fill="#a1a1aa" font-family="monospace" font-size="14">{ "notifications": true, "autoSave": true, "version": 2 }</text>
+
+  <!-- Active Prompt -->
+  <text x="70" y="360" fill="#a855f7" font-family="monospace" font-size="16" font-weight="bold">bt &gt;</text>
+  <text x="120" y="360" fill="#ffffff" font-family="monospace" font-size="16">session set token xyz123</text>
+  <rect x="365" y="343" width="10" height="22" fill="#22c55e" />
+</svg>
