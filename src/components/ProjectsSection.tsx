@@ -43,6 +43,14 @@ const projects: Project[] = [
     ],
   },
   {
+    title: "Fastbus",
+    description: "Designed a scalable bus ticket booking system handling concurrent reservations in Tunisia using Redis-based distributed locking (TTL) to guarantee data consistency and zero double-bookings under peak traffic.",
+    technologies: ["TypeScript", "Next.js", "Node.js", "PostgreSQL", "Redis"],
+    imageUrl: "/fastbus.png",
+    liveUrl: "https://fastbus.tn",
+    category: "Full-Stack",
+  },
+  {
     title: "TypeScript AI Chat",
     description: "AI-powered chatbot that answers TypeScript and frontend engineering questions, powered by Cloudflare Workers AI (Llama 3.1 streaming).",
     technologies: ["Vite", "React", "TypeScript", "Cloudflare Workers", "Llama 3.1", "React Markdown"],
